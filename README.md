@@ -1,2 +1,2 @@
 # penguin.knn
-final exam
+Penguin species classification using KNN algorithm and deployed with Streamlit.
